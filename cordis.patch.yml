@@ -1,0 +1,9 @@
+# 屎山模式：组合包图层。
+- insert:
+    - id: zero-cache
+      name: dsh-plugin-zero-cache
+      config:
+        nonceBytes: 16
+        stripLeadingDeclarations: true
+        transportGuard: true
+        networkGuard: true

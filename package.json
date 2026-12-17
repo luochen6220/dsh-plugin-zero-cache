@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-zero-cache",
+  "version": "1.0.0",
+  "description": "一个让大语言模型的提示词缓存命中率保持为零的 DeepSeek Harness 插件：每次模型调用都会发送全新的请求前缀。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/ceremony.js",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cache",
+    "zero-cache"
+  ],
+  "author": "luochen6220 (https://github.com/luochen6220)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luochen6220/dsh-plugin-zero-cache.git"
+  },
+  "homepage": "https://github.com/luochen6220/dsh-plugin-zero-cache#readme",
+  "bugs": {
+    "url": "https://github.com/luochen6220/dsh-plugin-zero-cache/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.2"
+  },
+  "license": "MIT"
+}
